@@ -13,7 +13,7 @@ dl, dd, ol, ul, figure {
 body {
   font: 400 16px/1.5 "Times New Roman", sans-serif;
   color: #FFFFFF;
-  background-color: #000000; 
+  background-color: #101827; 
   -webkit-text-size-adjust: 100%;
   -webkit-font-feature-settings: "kern" 1;
   -moz-font-feature-settings: "kern" 1;
@@ -179,7 +179,7 @@ pre {
       position: absolute;
       top: 9px;
       right: 15px;
-      background-color: black;
+      background-color: #101827;
       border: 1px solid #e8e8e8;
       border-radius: 5px;
       text-align: right; }
