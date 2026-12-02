@@ -10,4 +10,20 @@
   <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}">
+<meta property="og:site_name" content="Tareq Abuissa">
+
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Tareq Abuissa",
+  "alternateName": [
+    "Tareq Abuissa, composer",
+    "tareq.abuissa.net"
+  ],
+  "url": "https://tareq.abuissa.net/"
+}
+</script>
+{% endif %}
 </head>
